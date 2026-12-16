@@ -1,0 +1,48 @@
+# Nabeel Asif
+
+> Nabeel Asif is a Full Stack Engineer and Technical Lead based in Gujranwala, Pakistan, with 7 years of experience building and scaling production SaaS platforms in healthcare, accounting practice management, hiring, and performance management. He specializes in Node.js microservices, React and TypeScript, PostgreSQL, and AI-powered features such as LLM tool calling and in-app AI assistants.
+
+- Website: https://nabeelshiex.github.io/
+- LinkedIn: https://www.linkedin.com/in/nabeel-shiex
+- GitHub: https://github.com/Nabeelshiex
+- Email: nabeelshiex@gmail.com
+- CV (PDF): https://nabeelshiex.github.io/Nabeel_Asif_CV.pdf
+- Open to: full stack engineer and technical lead roles, including remote
+
+## Current role
+
+**Technical Lead, Velocix Private Limited (Feb 2026 – present)**, working on ABAEngine (abaengine.com), a multi-tenant practice management and clinical platform for Applied Behavior Analysis (ABA) therapy providers with admin, employee, and parent portals. He leads full stack development across the backend and web apps:
+
+- Clinical module: goal libraries and templates, treatment plans with locking, live session data collection (trials, frequency, duration, latency, MSWO preference assessments), automated mastery criteria, phase-change rules, and interobserver agreement (IOA).
+- Clinical analytics: clinical dashboard and global graphs with weekly and monthly aggregation, pinned graphs, PNG and CSV export, and graphs in session forms and PDF reports.
+- Scheduling: re-engineered authorization-based scheduling with rescheduling, overlap detection, overtime and MUE limits, rollover of contracted hours, and grid and calendar sync.
+- Billing: Stripe subscription module with rate cards, paginated invoices, and nightly billing jobs; Plaid bank linking; claims CSV export and claim overlap checks.
+- Forms and documents: SurveyJS form builder, e-signature revamp, PDF downloads, and role-based sharing.
+- Platform: merged the employee app into the admin app with role-based login, MFA with Descope, Sentry, and TypeORM migrations.
+- Tech: TypeScript, Node.js (Express.js), PostgreSQL, TypeORM, React.js, Redux Toolkit, Material UI, SurveyJS, Chart.js, Stripe, Plaid, Descope, Docker, Kubernetes, GitHub Actions, Sentry.
+
+## Previous experience
+
+**Technical Lead (promoted from Full Stack Developer), Venturenox, Lahore (Feb 2021 – Jul 2026)**
+
+- **Levvy (levvy.com)**: practice management platform for accounting firms. Delivered roughly 80% of the platform across 9 microservices (8 Node.js, 1 Python). Owned architecture, technical direction, and release delivery. Built Levvy AI Chat, an in-app AI assistant that uses LLM tool calling to pick internal APIs, runs them with the user's permissions, and answers from live data, with Langfuse for LLM observability. Also built workflow management with recurrence rules, year-ahead recurring task generation, in-task time tracking, ClickHouse and Cube.js analytics, accounting and invoicing, QuickBooks Online and Xero via Codat, Zapier and Slack integrations, a client password vault, and RBAC. Tech: Node.js, Python, PostgreSQL, Objection.js, Knex.js, ClickHouse, Cube.js, Kafka, Ambassador API Gateway, React, Redux, Docker.
+- **Testfuse (testfuse.com)**: AI-powered pre-employment testing platform used by 200+ hiring teams. Built the AI assessment generator (job description to editable assessment), test library and custom test packs, candidate test flows including an in-browser coding environment, the public API, and the super-admin panel.
+- **Crewnetics (crewnetics.com)**: AI-powered performance management and OKR platform. Built integrations with Google Workspace, Google Meet, Slack, Jira, GitHub, and Figma; communication analysis; AI-suggested OKRs; micro-surveys and 360° feedback; and high-volume data schemas. Tech included Cube.js and Amazon Redshift.
+- **Bullrun**: microservices inventory and distribution system for a dairy supply business. Built the warehouse module.
+
+**Freelance Full Stack Developer, Fiverr (Jan 2020 – Feb 2021)**: built an Amazon order management system via Linnworks with a multi-stage order pipeline, reviewer approvals, tracking, and CSV and PDF reporting.
+
+## Skills
+
+- Frontend: TypeScript, JavaScript (ES6+), React.js, Redux Toolkit, HTML5, CSS3, SCSS, Material UI, Bootstrap
+- Backend and architecture: Node.js, Express.js, microservices, RESTful APIs, WebSockets, Kafka, Ambassador API Gateway, cron jobs
+- AI and LLMs: LLM integration, AI assistants, function and tool calling, prompt engineering, Langfuse
+- Data: PostgreSQL, MongoDB, ClickHouse, Amazon Redshift, Cube.js, TypeORM, Objection.js, Knex.js, Mongoose
+- Cloud and DevOps: Docker, Kubernetes, GitHub Actions, Sentry
+- Integrations: Stripe, Plaid, Descope, Codat, QuickBooks Online, Xero, Zapier, Slack
+- Testing and tools: Jest, Mocha, Swagger, Postman, Git, Jira, Figma
+
+## Education and languages
+
+- Bachelor of Science (BS), Computer Science, Government College University, Lahore, Pakistan (graduated Oct 2020)
+- English: Advanced (C1). Urdu: Proficient (C2).

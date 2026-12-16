@@ -1,0 +1,7 @@
+# All crawlers, including search engines and AI assistants
+# (Googlebot, Bingbot, GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot,
+# Claude-SearchBot, PerplexityBot, Google-Extended, Applebot), are welcome.
+User-agent: *
+Allow: /
+
+Sitemap: https://nabeelshiex.github.io/sitemap.xml
